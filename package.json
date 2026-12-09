@@ -37,7 +37,7 @@
     "express": "5.2.1",
     "jsonwebtoken": "9.0.2",
     "toml": "5.0.1",
-    "ws": "8.21.0"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "nodemon": "3.1.10"
